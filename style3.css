@@ -1,0 +1,99 @@
+.navbar{
+    background-color: orange;
+    height: 40px;
+    justify-content: space-around;
+}
+.logo-title{
+    color: orange;
+    height: 60px;
+    display:inline-block;
+    display: flex;
+    
+}
+.heading{
+  color: black;
+  justify-content: space-between;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+.logo-title{
+    display:flex;
+    align-items: center;
+}
+.nav-links a {
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+.nav-links{
+    display: flex;
+    margin-right: 20px;
+    justify-content: space-between;
+    align-items: end;
+}
+.subtitle{
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+    height: 50px;
+}
+
+.topic{
+    height: 15px;
+    font-size: 25px;
+    text-decoration: underline;
+    font-weight: bold;
+}
+.text{
+    color:brown;
+    font-size: 20px;
+}
+.description{
+    text-decoration: underline;
+}
+.teams{
+    text-decoration: underline;
+}
+.navbar:hover{
+    background-color: #ff8c00;
+}
+.icon{
+    font-size: 50px;
+    height: 50px;
+    margin-left: 200px;
+}
+.team-logo{
+    text-align: center;
+}
+.icon2{
+   font-size: 50px ;
+   margin-left: 200px ;
+   margin-top: 150px;
+   
+}
+.parents{
+   align-items: center;
+   height: 100px;
+   display:flex;
+}
+.icon3{
+    font-size: 50px;
+    margin-left: 200px;
+    margin-top: 150px;
+}
+.gallery{
+    font-size: 20px;
+    text-decoration: underline;
+}
+.foot{
+    background-color: #222222;
+    display:flex;
+    color: white;
+    text-align: center;
+    justify-content: center;
+
+}
